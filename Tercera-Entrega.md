@@ -22,7 +22,7 @@ Link al vostre a la pàgina del vostre client fet amb Angular.js  (desplegat a h
 - Aleix: 0h
 - Oriol: -1h
 - Victor: 0h
-- Albert: 0h
+- Albert: 1.5h
 
 ### Repartiment
 
