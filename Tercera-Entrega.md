@@ -1,4 +1,4 @@
-#SEGONA ENTREGA
+#TERCERA ENTREGA
 ##Tasks
 
 ### To-Do List
@@ -19,36 +19,27 @@ Link al vostre a la pàgina del vostre client fet amb Angular.js  (desplegat a h
 
 ### Hores de treball
 
-- Aleix: 9h
-- Oriol: 10,5h
-- Victor: 9h
-- Albert: 9h
+- Aleix: 0h
+- Oriol: -1h
+- Victor: 0h
+- Albert: 0h
 
 ### Repartiment
 
-- Aleix: Submissions
-- Oriol: Comments
-- Victor: Replies
-- Albert: Users
-
-### Que s'ha de lliurar?
-
-- El fitxer /api/api.yaml, amb la documentació feta amb [*Editor Swagger*](http://editor.swagger.io/) de la vostra API.
-- Wiki amb la info sobre incidències i **hores de dedicació**.
+- Aleix:
+- Oriol:
+- Victor:
+- Albert:
 
 ### Com s'ha de lliurar?
 
-Un membre de l'equip ha de clicar a sobre el botó "*Afegir Tramesa*" que hi ha a sota d'aquesta pàgina i editar el camp de text que apareix per tal d'escriure-hi la URI del vostre repositori *Bitbucket/GitHub*. 
+Un membre de l'equip ha de clicar a sobre el botó "Afegir Tramesa" que hi ha a sota d'aquesta pàgina i editar el camp de text que apareix per tal d'escriure-hi la URI del vostre repositori Bitbucket/GitHub. 
 
-Després de "*Desa els canvis*", assegureu-vos que cliqueu el botó "*Trametre tasca*".
+### Com s'avaluarà?
 
-### Puntuació
-
-El vostre lliurament tindrà una nota que es calcularà:
-
-- *Info del repositori (pàgina principal, wiki)*: 10%
-- *Disseny i documentació API*: 45 %
-- *Implementació API*: 45 %
+Info del repositori (pàgina principal, wiki): 10%
+Document del disseny intern del Client Angular.js: 30%
+Implementació Client Angular.js: 60 %
 
 ### Recordatori
 
