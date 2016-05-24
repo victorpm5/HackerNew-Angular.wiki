@@ -26,10 +26,10 @@ Link al vostre a la pàgina del vostre client fet amb Angular.js  (desplegat a h
 
 ### Repartiment
 
-- Aleix:
-- Oriol:
-- Victor:
-- Albert:
+- Aleix: User profile, user comments, user submissions.
+- Oriol: Reply, comments.
+- Victor: Login.
+- Albert: Submissions list (url/ask), threads.
 
 ### Com s'ha de lliurar?
 
