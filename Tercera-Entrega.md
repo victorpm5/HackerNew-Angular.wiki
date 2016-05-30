@@ -20,7 +20,7 @@ Link al vostre a la pàgina del vostre client fet amb Angular.js  (desplegat a h
 ### Hores de treball
 
 - Aleix: 0h
-- Oriol: 3h 20min
+- Oriol: 4h 20min
 - Victor: 0h
 - Albert: 1.5h
 
