@@ -9,4 +9,5 @@ En resum:
 3. El servidor ruby retorna a la URL passada com a parametre en el pas 1 i inclou com a parametres de la URL el token i el id de l'usuari.
 4. El client Angular té a la seva url el id de l'usuari i el seu token i pot fer les operacions pertinents
 
-![](https://drive.google.com/file/d/0B0lNDEMBxWvdSHg1MlBORGRab0U/view?usp=sharing)
+![](https://drive.google.com/file/d/0B0lNDEMBxWvdSHg1MlBORGRab0U/preview)
+https://drive.google.com/file/d/0B0lNDEMBxWvdSHg1MlBORGRab0U/preview
