@@ -22,7 +22,7 @@ Link al vostre a la pàgina del vostre client fet amb Angular.js  (desplegat a h
 - Aleix: 3h 30min
 - Oriol: 6h 20min
 - Victor: 0h
-- Albert: 1.5h
+- Albert: 9h
 
 ### Repartiment
 
