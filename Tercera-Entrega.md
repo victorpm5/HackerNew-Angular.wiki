@@ -19,8 +19,8 @@ Link al vostre a la pàgina del vostre client fet amb Angular.js  (desplegat a h
 
 ### Hores de treball
 
-- Aleix: 3h 30min
-- Oriol: 6h 20min
+- Aleix: 9h 30min
+- Oriol: 8h 20min
 - Victor: 10h
 - Albert: 9h
 
